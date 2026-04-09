@@ -1,0 +1,49 @@
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: sans-serif;
+    background: radial-gradient(circle, #1a1a1a, #000);
+    color: #fff;
+}
+
+.container {
+    text-align: center;
+    background: #111;
+    padding: 30px;
+    border-radius: 12px;
+    width: 400px;
+}
+
+button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    border: none;
+    background: #00c853;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.opcao {
+    display: block;
+    margin: 10px 0;
+    padding: 10px;
+    background: #222;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.opcao:hover {
+    background: #333;
+}
+
+.correto {
+    background: #00c853 !important;
+}
+
+.errado {
+    background: #d50000 !important;
+}
